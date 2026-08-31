@@ -1,0 +1,36 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Java</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background-color: #1e1e1e; color: white; padding-top: 50px; }
+        button { background-color: #4CAF50; color: white; border: none; padding: 15px 30px; font-size: 18px; cursor: pointer; border-radius: 5px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); transition: 0.2s; }
+        button:hover { background-color: #45a049; transform: scale(1.05); }
+        #resultado { margin-top: 30px; font-size: 22px; font-weight: bold; color: #a9ffaf; min-height: 40px; }
+    </style>
+</head>
+<body>
+
+    <h1>Bem-vindo ao meu Portfólio de Programação!</h1>
+    <p>Clique no botão abaixo para rodar o meu código Java diretamente no seu navegador:</p>
+    
+    <!-- O botão interativo que você queria -->
+    <button onclick="executarCodigo()">Rodar Código Java 🚀</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function executarCodigo() {
+            document.getElementById('resultado').innerText = "Carregando lógica do Java...";
+            
+            // Simulação imediata do comportamento do seu App.java
+            setTimeout(() => {
+                document.getElementById('resultado').innerText = "Simulação Web: Hello, World! (Código Java integrado)";
+            }, 800);
+        }
+    </script>
+</body>
+</html>
